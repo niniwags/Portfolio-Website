@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ninaad Wagle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .skill-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .project-card {
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-purple-600">My Portfolio</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-purple-600 transition">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-purple-600 transition">Projects</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition">Contact</a>
+                </div>
+                <button class="md:hidden" onclick="toggleMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#about" class="block py-2 text-gray-700 hover:text-purple-600">About</a>
+                <a href="#skills" class="block py-2 text-gray-700 hover:text-purple-600">Skills</a>
+                <a href="#projects" class="block py-2 text-gray-700 hover:text-purple-600">Projects</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-purple-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-32 pb-20 mt-16">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Hello, I'm Ninaad</h1>
+            <p class="text-xl md:text-2xl mb-8">Finance Enthusiast | AI/ML Student | Leader</p>
+            <a href="#contact" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition inline-block">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <img src="images/profile.png" alt="Your Name" class="w-64 h-64 rounded-full mx-auto object-cover">
+                </div>
+                <div class="md:w-2/3">
+                    <p class="text-lg text-gray-700 mb-4">
+                        I'm an AI/ML student with a deep passion for the fusion of Finance with Tech. With experience in Equity Research and Python, I want to strengthen my analytical capabilities and provide impactful, insight-driven solutions through data .
+                    </p>
+                    <p class="text-lg text-gray-700 mb-4">
+                        I am currently studying for my CFA L1 exam, and I've worked on making financial report for Muthoot Finance, Apollo Hospitals. I've worked on numerous tech projects ranging from personal portfolios to RAG agents. I'm always eager to learn new technologies and improve my craft.
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        When I'm not coding or doing research, you can find me exploring new economic trends, fiddling with new LLM models, or enjoying a good game of badminton.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">My Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="skill-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Programming Languages</h3>
+                    <p class="text-gray-600 mb-4">Python, C++, Flutter, SQL, HTML/CSS</p>
+                    <div class="w-full bg-gray-200 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-4xl mb-4">⚙️</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">DS/ML</h3>
+                    <p class="text-gray-600 mb-4">RAG, Data Pipelining, Jupyter, Marimo, Numpy, Pandas, Scikit-learn</p>
+                    <div class="w-full bg-gray-200 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="text-4xl mb-4">💲</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Finance</h3>
+                    <p class="text-gray-600 mb-4">Equity Research, Report Writing, Financial Modelling</p>
+                    <div class="w-full bg-gray-200 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="images/bovine.jpg" alt="Project Name" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Bovine Image Classifier</h3>
+                        <p class="text-gray-600 mb-4">AI image-based classifier standardizes breed identification in real time to cut errors</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Flutter</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Gemini</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="images/rag.png" alt="Project Name" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">RAG Agent For Financial Ratio Analysis</h3>
+                        <p class="text-gray-600 mb-4">Built using Llama Index, upload a pdf of financial ratios and ask questions without hallucinations</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Llama Index</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">HuggingFace</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="images/ibm.png" alt="Project Name" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">IBM DS Capstone</h3>
+                        <p class="text-gray-600 mb-4">End to end data pipelining project</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="images/muthoot.png" alt="Project Name" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Financial Report on Muthoot Finance</h3>
+                        <p class="text-gray-600 mb-4">Conducted FSA, Industry Analysis, Peer Analysis and Concall Analysis</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Excel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Get In Touch</h2>
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <span class="text-2xl mr-4">📧</span>
+                                <div>
+                                    <p class="font-semibold text-gray-700">Email</p>
+                                    <a href="mailto:your.email@example.com" class="text-purple-600 hover:text-purple-700">ninaad.wagle@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-2xl mr-4">📱</span>
+                                <div>
+                                    <p class="font-semibold text-gray-700">Phone</p>
+                                    <a href="tel:+1234567890" class="text-purple-600 hover:text-purple-700">+91 9326458585</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-2xl mr-4">📍</span>
+                                <div>
+                                    <p class="font-semibold text-gray-700">Location</p>
+                                    <p class="text-gray-600">Mumbai, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <h4 class="font-semibold mb-3 text-gray-700">Follow Me</h4>
+                            <div class="flex gap-4">
+                                <a href="#" class="bg-purple-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-700 transition">in</a>
+                                <a href="#" class="bg-purple-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-700 transition">📱</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <form class="space-y-4">
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="your.email@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="Your message..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p>&copy; 2025 Ninaad Wagle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
